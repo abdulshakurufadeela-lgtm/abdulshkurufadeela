@@ -1,0 +1,6 @@
+{
+  "name": "Digital Creator & Web Services Portfolio",
+  "description": "A modern, high-converting one-page portfolio for web design, graphic design, and video production services for local and global businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
